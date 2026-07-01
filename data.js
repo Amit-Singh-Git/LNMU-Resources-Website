@@ -250,8 +250,16 @@ const Syllabus_CoursesStructure = [
             { subjectName: 'Hindi', hindi: 'हिंदी', categories: [] },
             { subjectName: 'English', hindi: 'अंग्रेज़ी', categories: [] },
             { subjectName: 'Geography', hindi: 'भूगोल', categories: [] },
+            { subjectName: 'Maithili', hindi: 'मैथिली', categories: [] },
+            { subjectName: 'Music', hindi: 'संगीत', categories: [] },
+            { subjectName: 'Urdu', hindi: 'उर्दू', categories: [] },
+            { subjectName: 'Home Science', hindi: 'घरेलू विज्ञान', categories: [] },
             { subjectName: 'Sociology', hindi: 'समाजशास्त्र', categories: [] },
             { subjectName: 'Psychology', hindi: 'मनोविज्ञान', categories: [] },
+            { subjectName: 'Philosophy', hindi: 'दर्शनशास्त्र', categories: [] },
+            { subjectName: 'Sanskrit', hindi: 'संस्कृत', categories: [] },
+            
+            
             
         ]
     },
@@ -259,8 +267,8 @@ const Syllabus_CoursesStructure = [
         courseName: 'B.Sc. (Science)', hindi: 'बी.एससी.',
         subjects: [
             { subjectName: 'Physics', hindi: 'भौतिकी', categories: [] },
-            { subjectName: 'Chemistry', hindi: 'रसायन विज्ञान', categories: [] },
             { subjectName: 'Mathematics', hindi: 'गणित', categories: [] },
+            { subjectName: 'Chemistry', hindi: 'रसायन विज्ञान', categories: [] },
             { subjectName: 'Botany', hindi: 'जीव विज्ञान', categories: [] },
             { subjectName: 'Zoology', hindi: 'प्राणी विज्ञान', categories: [] }
         ]
@@ -268,8 +276,10 @@ const Syllabus_CoursesStructure = [
     {
         courseName: 'B.Com. (Commerce)', hindi: 'बी.कॉम.',
         subjects: [
-            { subjectName: 'Accounting', hindi: 'लेखांकन', categories: [] },
-            { subjectName: 'Business Studies', hindi: 'व्यवसाय अध्ययन', categories: [] }
+            { subjectName: 'Marketing', hindi: 'मार्केटिंग', categories: [] },
+            { subjectName: 'Human Resource Management (HRM)', hindi: 'मानव संसाधन प्रबंधन', categories: [] },
+            { subjectName: 'Accounting & Finance', hindi: 'लेखांकन और वित्त', categories: [] }
+            
         ]
     },
 
@@ -354,15 +364,112 @@ insertPDF("Syllabus", "B.Ed. (Teaching)", "Year 1", "Contemporary India", "None"
 ]);
 
 
+
+
+//      =======================================================================
+//                 Syllabus PDFs (New Method with "None" for Semester)
+//      =======================================================================
 // 🚀 SYLLABUS में PDF ऐड करने का नया तरीका (Semester की जगह "None" लिखें)
+
+//  -------------------------------------
+//         B.A. (Arts) Syllabus PDFs
+//  -------------------------------------
+
 insertPDF("Syllabus", "B.A. (Arts)", "None", "History", "None", [
-    { title: "B.A. History Complete Syllabus", year: "2024-28", url: "pdfs/history_syllabus_all.pdf" }
+    { title: "B.A. History Complete Syllabus", year: "2024-28", url: "Syllabus/BA/History.pdf" }
 ]);
 
-insertPDF("Syllabus", "B.Sc. (Science)", "None", "Physics", "Major", [
-    { title: "B.Sc. Physics Complete Syllabus", year: "2024-28", url: "pdfs/physics_syllabus.pdf" }
+insertPDF("Syllabus", "B.A. (Arts)", "None", "Political Science", "None", [
+    { title: "B.A. Political Science Complete Syllabus", year: "2024-28", url: "Syllabus/BA/Political-Science.pdf" }
 ]);
 
 insertPDF("Syllabus", "B.A. (Arts)", "None", "Hindi", "None", [
-    { title: "B.A. Hindi Complete Syllabus", year: "2023 Version", url: "PYQ_Pdfs/BA-Hindi.pdf" }
+    { title: "B.A. Hindi Complete Syllabus", year: "2023 Version", url: "Syllabus/BA/Hindi.pdf" }
+]);
+
+insertPDF("Syllabus", "B.A. (Arts)", "None", "English", "None", [
+    { title: "B.A. English Complete Syllabus", year: "2023 Version", url: "Syllabus/BA/English.pdf" }
+]);
+
+insertPDF("Syllabus", "B.A. (Arts)", "None", "Geography", "None", [
+    { title: "B.A. Geography Complete Syllabus", year: "2023 Version", url: "Syllabus/BA/Geography.pdf" }
+]);
+
+insertPDF("Syllabus", "B.A. (Arts)", "None", "Home Science", "None", [
+    { title: "B.A. Home Science Complete Syllabus", year: "2023 Version", url: "Syllabus/BA/Home-Science.pdf" }
+]); 
+
+insertPDF("Syllabus", "B.A. (Arts)", "None", "Sociology", "None", [
+    { title: "B.A. Sociology Complete Syllabus", year: "2023 Version", url: "Syllabus/BA/Sociology.pdf" }
+]);
+
+insertPDF("Syllabus", "B.A. (Arts)", "None", "Psychology", "None", [
+    { title: "B.A. Psychology Complete Syllabus", year: "2023 Version", url: "Syllabus/BA/Psychology.pdf" }
+]);
+
+insertPDF("Syllabus", "B.A. (Arts)", "None", "Maithili", "None", [
+    { title: "B.A. Maithili Complete Syllabus", year: "2023 Version", url: "Syllabus/BA/Maithili.pdf" }
+]);
+
+insertPDF("Syllabus", "B.A. (Arts)", "None", "Music", "None", [
+    { title: "B.A. Music Complete Syllabus", year: "2023 Version", url: "Syllabus/BA/Music.pdf" }
+]); 
+
+insertPDF("Syllabus", "B.A. (Arts)", "None", "Urdu", "None", [
+    { title: "B.A. Urdu Complete Syllabus", year: "2023 Version", url: "Syllabus/BA/Urdu.pdf" }
+]);
+
+insertPDF("Syllabus", "B.A. (Arts)", "None", "Philosophy", "None", [
+    { title: "B.A. Philosophy Complete Syllabus", year: "2023 Version", url: "Syllabus/BA/Philosophy.pdf" }
+]);
+
+insertPDF("Syllabus", "B.A. (Arts)", "None", "Sanskrit", "None", [
+    { title: "B.A. Sanskrit Complete Syllabus", year: "2023 Version", url: "Syllabus/BA/Sanskrit.pdf" }
+]);
+
+
+
+
+
+
+// ------------------------------------------
+//        B.Sc. (Science) Syllabus PDFs
+// ------------------------------------------
+
+insertPDF("Syllabus", "B.Sc. (Science)", "None", "Physics", "None", [
+    { title: "B.Sc. Physics Complete Syllabus", year: "2023 Version", url: "Syllabus/BSC/Physics.pdf" }
+]);
+
+insertPDF("Syllabus", "B.Sc. (Science)", "None", "Mathematics", "None", [
+    { title: "B.Sc. Mathematics Complete Syllabus", year: "2023 Version", url: "Syllabus/BSC/Mathematics.pdf" }
+]);
+
+insertPDF("Syllabus", "B.Sc. (Science)", "None", "Chemistry", "None", [
+    { title: "B.Sc. Chemistry Complete Syllabus", year: "2023 Version", url: "Syllabus/BSC/Chemistry.pdf" }
+]);
+
+insertPDF("Syllabus", "B.Sc. (Science)", "None", "Botany", "None", [
+    { title: "B.Sc. Botany Complete Syllabus", year: "2023 Version", url: "Syllabus/BSC/Botany.pdf" }
+]);
+
+insertPDF("Syllabus", "B.Sc. (Science)", "None", "Zoology", "None", [
+    { title: "B.Sc. Zoology Complete Syllabus", year: "2023 Version", url: "Syllabus/BSC/Zoology.pdf" }
+]);
+
+
+
+// ---------------------------------------------
+//        B.Com. (Commerce) Syllabus PDFs
+// ---------------------------------------------
+
+insertPDF("Syllabus", "B.Com. (Commerce)", "None", "Marketing", "None", [
+    { title: "B.Com. Marketing Complete Syllabus", year: "2023 Version", url: "Syllabus/BCOM/Marketing.pdf" }
+]);
+
+insertPDF("Syllabus", "B.Com. (Commerce)", "None", "Human Resource Management (HRM)", "None", [
+    { title: "B.Com. Human Resource Management (HRM) Complete Syllabus", year: "2023 Version", url: "Syllabus/BCOM/Human Resource Management (HRM).pdf" }
+]);
+
+insertPDF("Syllabus", "B.Com. (Commerce)", "None", "Accounting & Finance", "None", [
+    { title: "B.Com. Accounting & Finance Complete Syllabus", year: "2023 Version", url: "Syllabus/BCOM/Accounting & Finance.pdf" }
 ]);
